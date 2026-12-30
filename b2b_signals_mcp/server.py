@@ -136,29 +136,45 @@ TOOLS: list[dict[str, Any]] = [
     {
         "name": "find_active_podcast_host_emails",
         "description": (
-            "Find active podcasts by niche, filter out inactive 'podfaded' shows, and extract "
-            "verified host emails from RSS feeds/websites plus current sponsors from episode show notes."
+            "Find active podcasts by niche keyword on Apple Podcasts & RSS, filter out inactive "
+            "'podfaded' shows, and extract verified host/producer emails plus current show-notes sponsors."
         ),
         "actor": "tai-01~podcast-host-email-sponsor-scraper",
         "inputSchema": {
             "type": "object",
             "properties": {
-                "searchTerms": {
+                "keywords": {
                     "type": "array",
                     "items": {"type": "string"},
-                    "description": "Niche keywords (e.g. ['B2B SaaS', 'RevOps', 'Shopify']).",
+                    "description": "Niche topic keywords to search (e.g. ['B2B SaaS', 'AI founders', 'ecommerce growth']).",
                 },
-                "maxActiveDaysSinceLastEpisode": {
+                "country": {
+                    "type": "string",
+                    "default": "US",
+                    "description": "Two-letter Apple Podcasts country store code (e.g. 'US', 'GB', 'CA').",
+                },
+                "activeWithinDays": {
                     "type": "integer",
-                    "default": 45,
-                    "description": "Only return active podcasts that published an episode within N days.",
+                    "default": 60,
+                    "description": "Only return active podcasts that published an episode within the last N days.",
+                },
+                "minEpisodes": {
+                    "type": "integer",
+                    "default": 5,
+                    "description": "Minimum total episode count to filter out abandoned test shows.",
                 },
                 "maxPodcasts": {
                     "type": "integer",
                     "default": 25,
+                    "description": "Maximum number of matching podcasts to extract.",
+                },
+                "onlyWithEmail": {
+                    "type": "boolean",
+                    "default": True,
+                    "description": "Return only shows where a verified direct host/producer email was extracted.",
                 },
             },
-            "required": ["searchTerms"],
+            "required": ["keywords"],
         },
     },
     {
@@ -171,21 +187,33 @@ TOOLS: list[dict[str, Any]] = [
         "inputSchema": {
             "type": "object",
             "properties": {
-                "queries": {
+                "searchQueries": {
                     "type": "array",
                     "items": {"type": "string"},
-                    "description": "Chrome Web Store search queries or extension URLs/IDs.",
+                    "description": "Chrome Web Store search keywords (e.g. ['linkedin crm', 'shopify', 'screen recorder']).",
+                },
+                "extensions": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "description": "Optional specific Chrome Web Store URLs or 32-character extension IDs.",
+                },
+                "minActiveUsers": {
+                    "type": "integer",
+                    "default": 1000,
+                    "description": "Minimum active Chrome user count filter for traction or M&A scouting.",
                 },
                 "maxExtensions": {
                     "type": "integer",
                     "default": 20,
+                    "description": "Maximum number of Chrome extensions to scrape.",
                 },
                 "includeReviews": {
                     "type": "boolean",
                     "default": True,
+                    "description": "Extract structured recent user reviews and churn signals alongside each extension.",
                 },
             },
-            "required": ["queries"],
+            "required": ["searchQueries"],
         },
     },
 ]
