@@ -1,0 +1,62 @@
+# B2B Outbound Signal Monitors — MCP Server Tools, n8n Workflows & Clay Recipes
+
+Production-grade, pure-HTTP **B2B Buying-Signal Monitors & Compliance Validators** built for **Claude / Cursor / Windsurf MCP**, **n8n**, **Clay**, **Make**, and **Slack / Discord RevOps alerts**.
+
+Instead of scraping static directory dumps, these tools track **daily high-intent trigger events** (competitors getting 1-star reviews today, US startups filing SEC Form D venture rounds today, TCPA quiet-hours compliance before AI voice dialing) with **built-in cross-run deduplication (`$0` event charges on quiet days)**.
+
+---
+
+## Live Tools Included
+
+| Signal / Workflow | Apify Store Actor | Key Differentiator |
+| :--- | :--- | :--- |
+| **1. Competitor Churn Leads (Shopify)** | [`tai-01/shopify-app-churn-leads-scraper`](https://apify.com/tai-01/shopify-app-churn-leads-scraper) | Monitors 1–2★ Shopify App Store reviews, deduplicates across daily runs, and auto-resolves reviewer names to **verified live Shopify domains + contact emails** + Slack/n8n webhook alerts. |
+| **2. Newly Funded US Startups (SEC Form D)** | [`tai-01/sec-form-d-funded-startups-scraper`](https://apify.com/tai-01/sec-form-d-funded-startups-scraper) | Extracts daily SEC EDGAR Form D venture rounds **weeks before Crunchbase**, filters out hedge funds/REITs, extracts founders/CEOs + direct phone + raise amount, and enriches live `.com`/`.ai` domains. |
+| **3. US/CA Phone Carrier, VoIP & State Mini-TCPA Validator** | [`tai-01/us-phone-carrier-voip-tcpa-validator`](https://apify.com/tai-01/us-phone-carrier-voip-tcpa-validator) | Thousand-block NANP carrier/OCN, Mobile vs. Cloud-VoIP burner check, and real-time Federal (`8am–9pm`) + Strict State Mini-TCPA (`FL/OK/WA/MD/CT 8am–8pm`) quiet-hours check for Vapi/Retell/Twilio agents. |
+| **4. Active Podcast Host Emails & Sponsors** | [`tai-01/podcast-host-email-sponsor-scraper`](https://apify.com/tai-01/podcast-host-email-sponsor-scraper) | Filters out inactive "podfaded" shows and extracts verified `<itunes:email>` + website host contacts and current show-notes sponsors. |
+| **5. Chrome Web Store Developer & M&A Leads** | [`tai-01/chrome-web-store-developer-leads-reviews`](https://apify.com/tai-01/chrome-web-store-developer-leads-reviews) | Extracts exact active Chrome user counts, EU/DSA trader & developer support emails, legal entities, Manifest V3 permissions, abandon signals, and churn reviews. |
+
+---
+
+## 1-Minute Setup for AI Agents (Claude Desktop, Cursor, Windsurf, Cline)
+
+Add [`mcp-configs/claude_desktop_config.json`](mcp-configs/claude_desktop_config.json) to your MCP client configuration (replace `YOUR_APIFY_API_TOKEN` with a free token from [Apify Console → Integrations](https://console.apify.com/settings/integrations)):
+
+```json
+{
+  "mcpServers": {
+    "b2b-signal-monitors": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=tai-01/shopify-app-churn-leads-scraper,tai-01/sec-form-d-funded-startups-scraper,tai-01/us-phone-carrier-voip-tcpa-validator,tai-01/podcast-host-email-sponsor-scraper,tai-01/chrome-web-store-developer-leads-reviews",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}
+```
+
+**Example prompts you can run immediately in Claude or Cursor:**
+- *"Check newest 1-star and 2-star reviews on `klaviyo-email-marketing` and `gorgias`, enrich their live Shopify store domains and emails, and draft personalized migration outreach for any store using the app 1+ year."*
+- *"Find AI or Software startups that filed an SEC Form D round over $1M in the last 7 days, validate their HQ phone numbers for TCPA calling hours right now, and list their CEOs and websites."*
+
+---
+
+## Ready-to-Import n8n Workflows (`n8n-workflows/`)
+
+1. **[`shopify-competitor-churn-to-slack-and-crm.json`](n8n-workflows/shopify-competitor-churn-to-slack-and-crm.json)**
+   - Runs every morning at 08:00 -> triggers `tai-01/shopify-app-churn-leads-scraper` with `deduplicateAcrossRuns: true` -> filters verified Shopify storefronts with public emails -> pushes actionable churn alerts to Slack / CRM.
+2. **[`sec-form-d-newly-funded-startups-tcpa-outbound.json`](n8n-workflows/sec-form-d-newly-funded-startups-tcpa-outbound.json)**
+   - Runs every weekday at 09:00 -> pulls newly funded operating startups from SEC Form D (`deduplicateAcrossRuns: true`) -> pipes executive phone numbers through `tai-01/us-phone-carrier-voip-tcpa-validator` -> routes compliant mobile/landline leads in legal local calling windows to Voice/SDR outreach and email-only leads to cold email sequences.
+
+---
+
+## Clay HTTP API Enrichment Recipes (`clay-recipes/`)
+
+See **[`clay-recipes/CLAY_HTTP_API_SETUP.md`](clay-recipes/CLAY_HTTP_API_SETUP.md)** for copy-paste synchronous `run-sync-get-dataset-items` endpoints and JSON bodies for Clay tables (85% cheaper than per-dip phone carrier & storefront enrichment providers).
+
+---
+
+## License
+
+MIT

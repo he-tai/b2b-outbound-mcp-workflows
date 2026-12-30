@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "b2b-signal-monitors": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=tai-01/shopify-app-churn-leads-scraper,tai-01/sec-form-d-funded-startups-scraper,tai-01/us-phone-carrier-voip-tcpa-validator,tai-01/podcast-host-email-sponsor-scraper,tai-01/chrome-web-store-developer-leads-reviews",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}

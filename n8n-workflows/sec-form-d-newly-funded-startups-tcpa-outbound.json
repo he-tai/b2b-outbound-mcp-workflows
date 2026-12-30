@@ -1,0 +1,79 @@
+{
+  "name": "Daily SEC Form D Newly Funded Startups + State Mini-TCPA Call Router",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "1",
+      "name": "Weekday 09:00 Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tai-01~sec-form-d-funded-startups-scraper/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer {{$env.APIFY_API_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"query\": \"AI OR Software\",\n  \"daysBack\": 3,\n  \"maxItems\": 25,\n  \"excludeFundsAndRealEstate\": true,\n  \"minAmountSoldUsd\": 500000,\n  \"enrichCompanyWebsite\": true,\n  \"deduplicateAcrossRuns\": true,\n  \"stateStoreName\": \"n8n-daily-sec-form-d\"\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "2",
+      "name": "Pull Newly Funded Operating Startups (SEC Form D)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tai-01~us-phone-carrier-voip-tcpa-validator/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer {{$env.APIFY_API_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"phoneNumbers\": [\"{{ $json.phone }}\"],\n  \"defaultCountry\": \"US\"\n}"
+      },
+      "id": "3",
+      "name": "Validate Founder Phone & State Mini-TCPA Window",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [720, 300]
+    }
+  ],
+  "connections": {
+    "Weekday 09:00 Trigger": {
+      "main": [[{ "node": "Pull Newly Funded Operating Startups (SEC Form D)", "type": "main", "index": 0 }]]
+    },
+    "Pull Newly Funded Operating Startups (SEC Form D)": {
+      "main": [[{ "node": "Validate Founder Phone & State Mini-TCPA Window", "type": "main", "index": 0 }]]
+    }
+  }
+}
