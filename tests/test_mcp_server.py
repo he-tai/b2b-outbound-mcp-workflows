@@ -31,7 +31,7 @@ def main() -> None:
             "jsonrpc": "2.0",
             "id": 3,
             "method": "tools/call",
-            "params": {"name": "validate_us_phone_tcpa_carrier", "arguments": {"phones": ["+14155550199"]}},
+            "params": {"name": "validate_us_phone_tcpa_carrier", "arguments": {"phoneNumbers": ["+14155550199"]}},
         },
     ]
     payload = "\n".join(json.dumps(r) for r in requests) + "\n"

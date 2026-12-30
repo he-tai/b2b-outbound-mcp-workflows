@@ -1,0 +1,336 @@
+[
+  {
+    "adsh": "0002001954-26-000005",
+    "filingDate": "2026-12-16",
+    "cik": "0002001954",
+    "companyName": "OVERLAND AI INC.",
+    "entityType": "Corporation",
+    "yearIncorporated": 2022,
+    "jurisdiction": "DELAWARE",
+    "industryGroup": "Other Technology",
+    "isPooledFund": false,
+    "amountSoldUsd": 199999985,
+    "totalOfferingUsd": 200000000,
+    "amountRemainingUsd": 15,
+    "investorCount": 14,
+    "dateOfFirstSale": "2026-11-02",
+    "isAmendment": false,
+    "phone": "206-644-XXXX",
+    "street1": "900 N 34TH STREET",
+    "street2": "SUITE 400",
+    "city": "SEATTLE",
+    "state": "WA",
+    "zipCode": "98103",
+    "executives": [
+      {
+        "name": "Byron Boots",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Stephanie Bonk",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Christopher Morales",
+        "roles": "Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Zach White",
+        "roles": "Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Gregory Okopal",
+        "roles": "Executive Officer",
+        "titleClarification": ""
+      },
+      {
+        "name": "Jonathan Fink",
+        "roles": "Executive Officer",
+        "titleClarification": ""
+      },
+      {
+        "name": "Benjamin Barocas",
+        "roles": "Executive Officer",
+        "titleClarification": ""
+      },
+      {
+        "name": "Chetan Puttagunta",
+        "roles": "Director",
+        "titleClarification": ""
+      }
+    ],
+    "primaryExecutive": "Byron Boots",
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2001954/000200195426000005/primary_doc.xml",
+    "domainEnriched": true,
+    "websiteUrl": "https://www.overland.ai",
+    "contactEmails": [
+      "info@overland.ai",
+      "press@overland.ai"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/company/overland-ai/"
+  },
+  {
+    "adsh": "0002167175-26-000001",
+    "filingDate": "2026-12-17",
+    "cik": "0002167175",
+    "companyName": "Silverside AI LLC",
+    "entityType": "Limited Liability Company",
+    "yearIncorporated": 2024,
+    "jurisdiction": "DELAWARE",
+    "industryGroup": "Other",
+    "isPooledFund": false,
+    "amountSoldUsd": 1555000,
+    "totalOfferingUsd": 3000000,
+    "amountRemainingUsd": 1445000,
+    "investorCount": 13,
+    "dateOfFirstSale": "2026-09-22",
+    "isAmendment": false,
+    "phone": "925-963-XXXX",
+    "street1": "2265 BATTERY STREET",
+    "street2": "4TH FLOOR",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "zipCode": "94111",
+    "executives": [
+      {
+        "name": "Andrew O'Dell",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Paulo Jorge Caldas Pereira Jr.",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      }
+    ],
+    "primaryExecutive": "Andrew O'Dell",
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2167175/000216717526000001/primary_doc.xml",
+    "domainEnriched": true,
+    "websiteUrl": "https://www.silverside.ai",
+    "contactEmails": [
+      "communications@silverside.ai"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/company/silverside-ai"
+  },
+  {
+    "adsh": "0002103815-26-000002",
+    "filingDate": "2026-12-17",
+    "cik": "0002103815",
+    "companyName": "Filmless AI, Inc.",
+    "entityType": "Corporation",
+    "yearIncorporated": 2025,
+    "jurisdiction": "DELAWARE",
+    "industryGroup": "Other",
+    "isPooledFund": false,
+    "amountSoldUsd": 2000000,
+    "totalOfferingUsd": 2000000,
+    "amountRemainingUsd": 0,
+    "investorCount": 1,
+    "dateOfFirstSale": "2026-12-02",
+    "isAmendment": false,
+    "phone": "(800) 481-XXXX",
+    "street1": "2 EMBARCADERO CENTER",
+    "street2": "FLOOR 8",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "zipCode": "94111",
+    "executives": [
+      {
+        "name": "Andrew McNeil",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Casey Nep",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      }
+    ],
+    "primaryExecutive": "Andrew McNeil",
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2103815/000210381526000002/primary_doc.xml",
+    "domainEnriched": false,
+    "websiteUrl": null,
+    "contactEmails": [],
+    "linkedinUrl": null
+  },
+  {
+    "adsh": "0002170451-26-000001",
+    "filingDate": "2026-12-23",
+    "cik": "0002170451",
+    "companyName": "Cuanto AI Inc",
+    "entityType": "Corporation",
+    "yearIncorporated": 2025,
+    "jurisdiction": "DELAWARE",
+    "industryGroup": "Other Technology",
+    "isPooledFund": false,
+    "amountSoldUsd": 600000,
+    "totalOfferingUsd": 600000,
+    "amountRemainingUsd": 0,
+    "investorCount": 1,
+    "dateOfFirstSale": "2026-11-24",
+    "isAmendment": false,
+    "phone": "3466117XXXX",
+    "street1": "251 LITTLE FALLS DRIVE",
+    "street2": "",
+    "city": "WILMINGTON",
+    "state": "DE",
+    "zipCode": "19808",
+    "executives": [
+      {
+        "name": "Rafael Rubio Canton",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Jaf Aguiar Gon?alvez",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      }
+    ],
+    "primaryExecutive": "Rafael Rubio Canton",
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2170451/000217045126000001/primary_doc.xml",
+    "domainEnriched": false,
+    "websiteUrl": null,
+    "contactEmails": [],
+    "linkedinUrl": null
+  },
+  {
+    "adsh": "0002167580-26-000001",
+    "filingDate": "2026-12-23",
+    "cik": "0002167580",
+    "companyName": "BluePond Ai, Inc.",
+    "entityType": "Corporation",
+    "yearIncorporated": 2023,
+    "jurisdiction": "DELAWARE",
+    "industryGroup": "Business Services",
+    "isPooledFund": false,
+    "amountSoldUsd": 8150000,
+    "totalOfferingUsd": null,
+    "amountRemainingUsd": null,
+    "investorCount": 16,
+    "dateOfFirstSale": "2024-02-05",
+    "isAmendment": false,
+    "phone": "908692XXXX",
+    "street1": "51 HIGH MEADOW LANE",
+    "street2": "",
+    "city": "BERNARDS",
+    "state": "NJ",
+    "zipCode": "07920",
+    "executives": [
+      {
+        "name": "Tulika Rathi",
+        "roles": "Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Disha Gabani",
+        "roles": "Executive Officer",
+        "titleClarification": ""
+      }
+    ],
+    "primaryExecutive": "Tulika Rathi",
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2167580/000216758026000001/primary_doc.xml",
+    "domainEnriched": true,
+    "websiteUrl": "https://www.bluepond.ai",
+    "contactEmails": [
+      "info@bluepond.ai"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/company/bluepondai"
+  },
+  {
+    "adsh": "0002170726-26-000001",
+    "filingDate": "2026-12-16",
+    "cik": "0002170726",
+    "companyName": "SOVRA AI, Inc.",
+    "entityType": "Corporation",
+    "yearIncorporated": 2025,
+    "jurisdiction": "DELAWARE",
+    "industryGroup": "Other Technology",
+    "isPooledFund": false,
+    "amountSoldUsd": 6114433,
+    "totalOfferingUsd": 6114433,
+    "amountRemainingUsd": 0,
+    "investorCount": 13,
+    "dateOfFirstSale": "2026-11-30",
+    "isAmendment": false,
+    "phone": "(713) 569-XXXX",
+    "street1": "10497 TOWN AND COUNTRY WAY, SUITE 940",
+    "street2": "",
+    "city": "HOUSTON",
+    "state": "TX",
+    "zipCode": "77024",
+    "executives": [
+      {
+        "name": "David Dezso",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Joseph Musselman",
+        "roles": "Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Adam Bell",
+        "roles": "Executive Officer",
+        "titleClarification": ""
+      }
+    ],
+    "primaryExecutive": "David Dezso",
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2170726/000217072626000001/primary_doc.xml",
+    "domainEnriched": true,
+    "websiteUrl": "https://sovraai.com",
+    "contactEmails": [],
+    "linkedinUrl": null
+  },
+  {
+    "adsh": "0002165715-26-000001",
+    "filingDate": "2026-12-16",
+    "cik": "0002165715",
+    "companyName": "Acclaim Software, Inc.",
+    "entityType": "Corporation",
+    "yearIncorporated": 2025,
+    "jurisdiction": "DELAWARE",
+    "industryGroup": "Other Technology",
+    "isPooledFund": false,
+    "amountSoldUsd": 7384985,
+    "totalOfferingUsd": 7834992,
+    "amountRemainingUsd": 450007,
+    "investorCount": 13,
+    "dateOfFirstSale": "2026-11-02",
+    "isAmendment": false,
+    "phone": "662222XXXX",
+    "street1": "11801 DOMAIN BLVD.",
+    "street2": "3RD FLOOR",
+    "city": "AUSTIN",
+    "state": "TX",
+    "zipCode": "78758",
+    "executives": [
+      {
+        "name": "Jared King",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Matthew Teumer",
+        "roles": "Executive Officer, Director",
+        "titleClarification": ""
+      },
+      {
+        "name": "Nnamdi Okike",
+        "roles": "Director",
+        "titleClarification": ""
+      }
+    ],
+    "primaryExecutive": "Jared King",
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2165715/000216571526000001/primary_doc.xml",
+    "domainEnriched": false,
+    "websiteUrl": null,
+    "contactEmails": [],
+    "linkedinUrl": null
+  }
+]

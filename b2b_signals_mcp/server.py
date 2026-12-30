@@ -119,18 +119,23 @@ TOOLS: list[dict[str, Any]] = [
         "inputSchema": {
             "type": "object",
             "properties": {
-                "phones": {
+                "phoneNumbers": {
                     "type": "array",
                     "items": {"type": "string"},
-                    "description": "List of US/CA phone numbers to validate.",
+                    "description": "List of US/CA phone numbers to validate (e.g. ['+14158904000', '+13053714000']).",
                 },
-                "strictStateMiniTcpa": {
+                "defaultCountry": {
+                    "type": "string",
+                    "default": "US",
+                    "description": "Fallback ISO-2 country code for numbers without international prefix.",
+                },
+                "onlyMobile": {
                     "type": "boolean",
-                    "default": True,
-                    "description": "Enforce strict 8am-8pm State Mini-TCPA rules in FL, OK, WA, MD, and CT.",
+                    "default": False,
+                    "description": "Filter output to include only clean mobile/cellular numbers suitable for SMS.",
                 },
             },
-            "required": ["phones"],
+            "required": ["phoneNumbers"],
         },
     },
     {

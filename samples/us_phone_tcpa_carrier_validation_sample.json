@@ -1,0 +1,56 @@
+[
+  {
+    "rawInput": "+1 (305) 371-4000",
+    "e164": "+13053714000",
+    "nationalFormat": "(305) 371-4000",
+    "isValid": true,
+    "npa": "305",
+    "nxx": "371",
+    "thousandBlock": "4",
+    "lineType": "mobile",
+    "carrierName": "NEW CINGULAR WIRELESS PCS, LLC",
+    "ocn": "6214",
+    "isCloudVoipOrBurner": false,
+    "smsCapable": true,
+    "stateOrProvince": "FL",
+    "rateCenter": "MIAMI",
+    "recipientTimezone": "America/New_York",
+    "recipientLocalTime": "2026-12-30 20:30:00 EST",
+    "canCallNowFederalTcpa": true,
+    "canCallNowStrictStateTcpa": false,
+    "stateMiniTcpaRestricted": true,
+    "allowedLocalWindow": "08:00-20:00",
+    "riskScore": 20,
+    "recommendation": "MOBILE_RESPECT_8AM_8PM_STATE_CAP",
+    "riskFlags": [
+      "strict_state_mini_tcpa_jurisdiction"
+    ]
+  },
+  {
+    "rawInput": "(415) 890-4000",
+    "e164": "+14158904000",
+    "nationalFormat": "(415) 890-4000",
+    "isValid": true,
+    "npa": "415",
+    "nxx": "890",
+    "thousandBlock": "4",
+    "lineType": "voip",
+    "carrierName": "BANDWIDTH.COM CLEC, LLC - CA",
+    "ocn": "920E",
+    "isCloudVoipOrBurner": true,
+    "smsCapable": true,
+    "stateOrProvince": "CA",
+    "rateCenter": "SANFRNCSCO",
+    "recipientTimezone": "America/Los_Angeles",
+    "recipientLocalTime": "2026-12-30 17:30:00 PST",
+    "canCallNowFederalTcpa": true,
+    "canCallNowStrictStateTcpa": true,
+    "stateMiniTcpaRestricted": false,
+    "allowedLocalWindow": "08:00-21:00",
+    "riskScore": 40,
+    "recommendation": "CAUTION_VOIP_VERIFY_CONSENT",
+    "riskFlags": [
+      "cloud_voip_or_programmable_did"
+    ]
+  }
+]

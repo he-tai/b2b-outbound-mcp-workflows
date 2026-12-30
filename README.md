@@ -1,11 +1,22 @@
 # B2B Outbound Signal Monitors — MCP Server, n8n Workflows & Clay Recipes
 
+<!-- mcp-name: io.github.he-tai/b2b-outbound-mcp-workflows -->
+
 [![Glama MCP Score](https://glama.ai/mcp/servers/he-tai/b2b-outbound-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/servers/he-tai/b2b-outbound-mcp-workflows)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Production-grade, zero-dependency **Python MCP Server (`stdio` + remote HTTP)**, **n8n Workflows**, and **Clay HTTP API Recipes** for daily B2B buying-signal monitoring and outbound TCPA compliance.
 
 Instead of scraping static directory dumps, these tools track **daily high-intent trigger events** (competitors getting 1-star reviews today, US startups filing SEC Form D venture rounds today, TCPA quiet-hours compliance before AI voice dialing) with **built-in cross-run deduplication (`$0` event charges on quiet days)**.
+
+---
+
+## Verified Real Output Samples (`samples/`)
+
+Inspect real, sanitized production outputs before running a single query:
+- **[`samples/sec_form_d_newly_funded_ai_startups_dec2026.json`](samples/sec_form_d_newly_funded_ai_startups_dec2026.json)** — 7 real US AI & Software venture rounds (`$600K` to `$200M`, filed Dec 16–23, 2026) with hedge funds excluded and live `.ai`/`.com` domains enriched.
+- **[`samples/shopify_competitor_1star_churn_leads_dec2026.json`](samples/shopify_competitor_1star_churn_leads_dec2026.json)** — Real 1-star Shopify App Store churn reviews (including 2-to-7-year power merchants churning over 3x price hikes) with storefront contact email resolution.
+- **[`samples/us_phone_tcpa_carrier_validation_sample.json`](samples/us_phone_tcpa_carrier_validation_sample.json)** — Thousand-block NANP carrier/OCN lookup illustrating a Miami `(305)` mobile blocked at `20:30 EST` under Florida's `8am–8pm` Mini-TCPA vs. a San Francisco `(415)` Bandwidth Cloud-VoIP DID.
 
 ---
 
