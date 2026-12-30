@@ -1,6 +1,9 @@
-# B2B Outbound Signal Monitors — MCP Server Tools, n8n Workflows & Clay Recipes
+# B2B Outbound Signal Monitors — MCP Server, n8n Workflows & Clay Recipes
 
-Production-grade, pure-HTTP **B2B Buying-Signal Monitors & Compliance Validators** built for **Claude / Cursor / Windsurf MCP**, **n8n**, **Clay**, **Make**, and **Slack / Discord RevOps alerts**.
+[![Glama MCP Score](https://glama.ai/mcp/servers/he-tai/b2b-outbound-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/servers/he-tai/b2b-outbound-mcp-workflows)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+Production-grade, zero-dependency **Python MCP Server (`stdio` + remote HTTP)**, **n8n Workflows**, and **Clay HTTP API Recipes** for daily B2B buying-signal monitoring and outbound TCPA compliance.
 
 Instead of scraping static directory dumps, these tools track **daily high-intent trigger events** (competitors getting 1-star reviews today, US startups filing SEC Form D venture rounds today, TCPA quiet-hours compliance before AI voice dialing) with **built-in cross-run deduplication (`$0` event charges on quiet days)**.
 
@@ -19,6 +22,24 @@ Instead of scraping static directory dumps, these tools track **daily high-inten
 ---
 
 ## 1-Minute Setup for AI Agents (Claude Desktop, Cursor, Windsurf, Cline)
+
+### Option A: Local `stdio` Python MCP Server (Zero Third-Party Dependencies)
+
+```json
+{
+  "mcpServers": {
+    "b2b-signal-monitors": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/he-tai/b2b-outbound-mcp-workflows", "b2b-outbound-mcp"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Option B: Zero-Install Remote HTTP MCP
 
 Add [`mcp-configs/claude_desktop_config.json`](mcp-configs/claude_desktop_config.json) to your MCP client configuration (replace `YOUR_APIFY_API_TOKEN` with a free token from [Apify Console → Integrations](https://console.apify.com/settings/integrations)):
 

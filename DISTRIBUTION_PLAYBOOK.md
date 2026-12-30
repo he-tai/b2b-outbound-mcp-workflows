@@ -9,10 +9,12 @@ Apify Store internal search indexing takes days to weeks for brand-new Actors. D
 Every Apify Actor is automatically exposed as an HTTP MCP tool via `https://mcp.apify.com/?actors=...`.
 
 ### 1. `punkpeye/awesome-mcp-servers` (GitHub PR — 80k+ stars)
-Add a 1-line entry under **`Marketing`** or **`Customer Data Platforms`** (alphabetical order):
+First register `https://github.com/he-tai/b2b-outbound-mcp-workflows` on `https://glama.ai/mcp/servers` (required by `awesome-mcp-servers` backlink rule — `glama.json`, `Dockerfile`, and the Glama README badge are already baked into this repo).
+
+Add a 1-line entry under **`### 🎯 Customer Data Platforms`** in strict alphabetical order:
 
 ```markdown
-- [he-tai/b2b-outbound-mcp-workflows](https://github.com/he-tai/b2b-outbound-mcp-workflows) ☁️ - Daily B2B buying-signal monitors & outbound compliance tools via Apify MCP: Shopify competitor 1–2★ churn leads with storefront email resolution, daily SEC Form D newly funded US startups, US/CA NANP carrier + State Mini-TCPA quiet-hours validator, active podcast host emails, and Chrome Web Store developer leads.
+- [he-tai/b2b-outbound-mcp-workflows](https://github.com/he-tai/b2b-outbound-mcp-workflows) 🐍 ☁️ - Daily B2B buying-signal monitors and outbound compliance tools: Shopify competitor 1–2★ churn leads with storefront email resolution, daily SEC Form D newly funded US startups, US/CA NANP carrier + State Mini-TCPA quiet-hours validator, active podcast host emails, and Chrome Web Store developer leads.
 ```
 
 **PR Title:**

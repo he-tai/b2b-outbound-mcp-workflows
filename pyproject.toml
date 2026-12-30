@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b2b-outbound-mcp-workflows"
+version = "1.0.0"
+description = "MCP server for daily B2B buying-signal monitors (Shopify churn leads, SEC Form D newly funded startups, US NANP carrier & State Mini-TCPA compliance, active podcast hosts, Chrome Web Store leads)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Austin Tai"}]
+dependencies = []
+
+[project.scripts]
+b2b-outbound-mcp = "b2b_signals_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["b2b_signals_mcp*"]
