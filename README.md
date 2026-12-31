@@ -2,6 +2,7 @@
 
 <!-- mcp-name: io.github.he-tai/b2b-outbound-mcp-workflows -->
 
+[![PyPI](https://img.shields.io/pypi/v/b2b-outbound-mcp-workflows.svg)](https://pypi.org/project/b2b-outbound-mcp-workflows/)
 [![Glama MCP Score](https://glama.ai/mcp/servers/he-tai/b2b-outbound-mcp-workflows/badges/score.svg)](https://glama.ai/mcp/servers/he-tai/b2b-outbound-mcp-workflows)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -41,7 +42,7 @@ Inspect real, sanitized production outputs before running a single query:
   "mcpServers": {
     "b2b-signal-monitors": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/he-tai/b2b-outbound-mcp-workflows", "b2b-outbound-mcp"],
+      "args": ["--from", "b2b-outbound-mcp-workflows", "b2b-outbound-mcp"],
       "env": {
         "APIFY_TOKEN": "YOUR_APIFY_API_TOKEN"
       }
