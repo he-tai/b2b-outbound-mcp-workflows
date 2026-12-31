@@ -95,6 +95,11 @@ TOOLS: list[dict[str, Any]] = [
                     "default": True,
                     "description": "Filter out pooled investment funds, LP feeder vehicles, and real estate syndicates.",
                 },
+                "excludeAmendments": {
+                    "type": "boolean",
+                    "default": False,
+                    "description": "Skip Form D/A amendment filings and emit only brand-new first-time venture rounds.",
+                },
                 "enrichCompanyWebsite": {
                     "type": "boolean",
                     "default": True,
@@ -178,6 +183,16 @@ TOOLS: list[dict[str, Any]] = [
                     "default": True,
                     "description": "Return only shows where a verified direct host/producer email was extracted.",
                 },
+                "directUrls": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "description": "Optional direct Apple Podcasts show URLs or RSS feed XML URLs to enrich.",
+                },
+                "deduplicateAcrossRuns": {
+                    "type": "boolean",
+                    "default": False,
+                    "description": "Skip podcasts already emitted in previous scheduled runs ($0 duplicate event fee).",
+                },
             },
             "required": ["keywords"],
         },
@@ -216,6 +231,16 @@ TOOLS: list[dict[str, Any]] = [
                     "type": "boolean",
                     "default": True,
                     "description": "Extract structured recent user reviews and churn signals alongside each extension.",
+                },
+                "onlyAbandonedOrLowRated": {
+                    "type": "boolean",
+                    "default": False,
+                    "description": "Keep only stale (365+ days unupdated) or low-rated (<= 4.0 star) extensions for M&A/gap scouting.",
+                },
+                "deduplicateAcrossRuns": {
+                    "type": "boolean",
+                    "default": False,
+                    "description": "Skip Chrome extensions already returned in previous scheduled runs.",
                 },
             },
             "required": ["searchQueries"],
